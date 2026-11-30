@@ -1,15 +1,59 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/img/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link rel="icon" type="image/png" href="/img/logo.png" />
+    <link rel="apple-touch-icon" href="/img/logo.png" />
+
+    <title>Vuelos en Parapente Valle de Bravo | Clásico, Peñón y XC</title>
+    <meta name="description" content="Vuelos en parapente en Valle de Bravo con pilotos certificados. Elige entre Clásico, Peñón o XC. Consulta precios y reserva en línea." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Parapente Valle de Bravo" />
+    <meta property="og:title" content="Vuelos en Parapente Valle de Bravo | Clásico, Peñón y XC" />
+    <meta property="og:description" content="Vuela sobre el lago de Valle de Bravo con pilotos certificados. Reserva en línea." />
+    <meta property="og:image" content="https://www.parapentevalledebravo.mx/img/VUELO1.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TouristAttraction",
+      "name": "Parapente Valle de Bravo",
+      "description": "Vuelos en parapente con pilotos certificados sobre el lago de Valle de Bravo.",
+      "url": "https://www.parapentevalledebravo.mx/",
+      "image": "https://www.parapentevalledebravo.mx/img/VUELO1.jpeg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5 de Mayo 307",
+        "addressLocality": "Valle de Bravo",
+        "addressRegion": "Estado de México",
+        "addressCountry": "MX"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "07:00",
+        "closes": "18:00"
+      }
+    }
+    </script>
   </head>
   <body class="font-body text-dark-900 bg-white antialiased">
     <div id="root"></div>
+    <noscript>
+      <h1>Vuelos en parapente en Valle de Bravo</h1>
+      <p>Vuelo Clásico, vuelo desde el Peñón y experiencia XC con pilotos certificados. Reserva en línea o por WhatsApp.</p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

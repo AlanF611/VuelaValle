@@ -16,13 +16,13 @@ export const flightPackages: Record<FlightType, FlightPackage> = {
   },
   sunset: {
     id: 'sunset',
-    priceMXN: 1800,
+    priceMXN: 2900,
     duration: '35',
     image: '/img/VUELO3.jpeg',
   },
   xc: {
     id: 'xc',
-    priceMXN: 2900,
+    priceMXN: 3500,
     duration: '60',
     image: '/img/VUELO4.jpeg',
   },
